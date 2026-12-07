@@ -1,0 +1,5 @@
+node_modules/
+code/out/
+bundle*/
+*.log
+.DS_Store
